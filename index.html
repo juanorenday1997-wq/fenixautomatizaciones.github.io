@@ -2,67 +2,226 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Automatización con IA</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background: #0f172a;
-      color: white;
-      text-align: center;
-    }
-    .container {
-      padding: 60px 20px;
-    }
-    h1 {
-      font-size: 2.5rem;
-    }
-    p {
-      color: #cbd5f5;
-      max-width: 600px;
-      margin: auto;
-    }
-    .btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 20px;
-      background: #22c55e;
-      color: black;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
-    }
-    footer {
-      margin-top: 60px;
-      font-size: 0.9rem;
-      color: #94a3b8;
-    }
-    a {
-      color: #22c55e;
-    }
-  </style>
+  <title>AURA · Premium Streetwear</title>
+  <meta name="description" content="AURA — Premium Streetwear. Playeras oversize, regular y hoodies. Calidad, diseño y actitud.">
+  <link rel="icon" href="images/aura-monogram.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <div class="container">
-    <h1>Automatización de Negocios con IA</h1>
-    <p>
-      Ayudo a negocios a automatizar sus procesos mediante bots inteligentes en WhatsApp y Telegram,
-      mejorando atención al cliente y aumentando sus ventas.
-    </p>
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="AURA inicio">
+        <img src="images/aura-logo.jpeg" alt="AURA" class="brand-logo">
+      </a>
 
-    <a class="btn" href="mailto:tuemail@email.com">
-      Contactar
-    </a>
-  </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
 
-  <footer>
-    <p>
-      © 2026 Automatización IA |
-      <a href="privacy.html">Política de privacidad</a>
-    </p>
+      <nav class="nav-links" id="navLinks">
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <img src="images/aura-logo.jpeg" alt="AURA" class="hero-logo">
+      <p class="hero-tag">PREMIUM&nbsp;STREETWEAR</p>
+      <p class="hero-sub">Calidad, diseño y actitud en cada prenda. Playeras y hoodies con identidad propia.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn btn-primary">Ver colección</a>
+        <a href="#contacto" class="btn btn-ghost">Hacer pedido</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VALORES ===================== -->
+  <section class="values">
+    <div class="container values-row">
+      <span>Calidad</span>
+      <i aria-hidden="true">✦</i>
+      <span>Diseño</span>
+      <i aria-hidden="true">✦</i>
+      <span>Actitud</span>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTOS ===================== -->
+  <section id="productos" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">La colección</span>
+        <h2>Productos</h2>
+        <p class="section-sub">Precios por talla. Disponibles de S a 2XL.</p>
+      </div>
+
+      <div class="products">
+        <article class="product">
+          <!-- Reemplaza por la foto del producto: <img src="images/playera-oversize.jpg" alt="Playera Oversize"> -->
+          <div class="product-media"><div class="ph"><span>images/playera-oversize.jpg</span></div></div>
+          <div class="product-body">
+            <h3>Playera Oversize</h3>
+            <ul class="price-list">
+              <li><span>S – XL</span><span class="price">$350</span></li>
+              <li><span>2XL</span><span class="price">$400</span></li>
+            </ul>
+            <a href="#contacto" class="btn btn-dark btn-block">Pedir</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <!-- Reemplaza por la foto del producto: <img src="images/playera-regular.jpg" alt="Playera Regular"> -->
+          <div class="product-media"><div class="ph"><span>images/playera-regular.jpg</span></div></div>
+          <div class="product-body">
+            <h3>Playera Regular</h3>
+            <ul class="price-list">
+              <li><span>S – XL</span><span class="price">$325</span></li>
+              <li><span>2XL</span><span class="price">$380</span></li>
+            </ul>
+            <a href="#contacto" class="btn btn-dark btn-block">Pedir</a>
+          </div>
+        </article>
+
+        <article class="product">
+          <!-- Reemplaza por la foto del producto: <img src="images/hoodie.jpg" alt="Hoodie"> -->
+          <div class="product-media"><div class="ph"><span>images/hoodie.jpg</span></div></div>
+          <div class="product-body">
+            <h3>Hoodie</h3>
+            <ul class="price-list">
+              <li><span>S – XL</span><span class="price">$499</span></li>
+              <li><span>2XL</span><span class="price">$550</span></li>
+            </ul>
+            <a href="#contacto" class="btn btn-dark btn-block">Pedir</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section id="galeria" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lookbook</span>
+        <h2>Galería</h2>
+        <p class="section-sub">Nuestras prendas en acción.</p>
+      </div>
+
+      <!-- Reemplaza cada placeholder por tus fotos:
+           <div class="gallery-item"><img src="images/foto1.jpg" alt="Descripción"></div> -->
+      <div class="gallery">
+        <div class="gallery-item"><div class="ph"><span>images/foto1.jpg</span></div></div>
+        <div class="gallery-item"><div class="ph"><span>images/foto2.jpg</span></div></div>
+        <div class="gallery-item"><div class="ph"><span>images/foto3.jpg</span></div></div>
+        <div class="gallery-item"><div class="ph"><span>images/foto4.jpg</span></div></div>
+        <div class="gallery-item"><div class="ph"><span>images/foto5.jpg</span></div></div>
+        <div class="gallery-item"><div class="ph"><span>images/foto6.jpg</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section id="nosotros" class="section about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="images/aura-monogram.jpeg" alt="Monograma AURA" class="about-mono">
+      </div>
+      <div class="about-text">
+        <span class="eyebrow">La marca</span>
+        <h2>Sobre AURA</h2>
+        <p>
+          AURA nace de la calle y para la calle. Creamos streetwear premium para quienes
+          quieren expresar su identidad sin decir una palabra.
+        </p>
+        <p>
+          Cada prenda se piensa con cuidado: buenos materiales, diseños con carácter y
+          una actitud que no pasa desapercibida.
+        </p>
+        <a href="#productos" class="btn btn-dark">Explorar colección</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO / FORMULARIO ===================== -->
+  <section id="contacto" class="section section-alt">
+    <div class="container contact-grid">
+      <div class="contact-intro">
+        <span class="eyebrow">Pedidos</span>
+        <h2>Haz tu pedido</h2>
+        <p>Déjanos los datos de lo que quieres y te contactamos para confirmar talla, color y entrega.</p>
+      </div>
+
+      <!-- NOTA: formulario solo de diseño por ahora (no envía aún).
+           Cuando definamos el destino lo conectamos (WhatsApp, correo o Formspree). -->
+      <form class="contact-form" onsubmit="return false;">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="contacto">Correo o WhatsApp</label>
+          <input type="text" id="contacto" name="contacto" placeholder="¿Cómo te contactamos?">
+        </div>
+        <div class="field">
+          <label for="producto">Producto</label>
+          <select id="producto" name="producto">
+            <option>Playera Oversize</option>
+            <option>Playera Regular</option>
+            <option>Hoodie</option>
+          </select>
+        </div>
+        <div class="field field-row">
+          <div>
+            <label for="talla">Talla</label>
+            <select id="talla" name="talla">
+              <option>S</option><option>M</option><option>L</option><option>XL</option><option>2XL</option>
+            </select>
+          </div>
+          <div>
+            <label for="cantidad">Cantidad</label>
+            <input type="number" id="cantidad" name="cantidad" min="1" value="1">
+          </div>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="3" placeholder="Color, diseño, comentarios..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-dark btn-block">Enviar pedido</button>
+        <p class="form-note">* El envío del formulario se activará próximamente.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/aura-logo.jpeg" alt="AURA" class="footer-logo">
+        <p>Premium Streetwear · Calidad · Diseño · Actitud</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AURA · Todos los derechos reservados · <a href="privacy.html" style="text-decoration:underline;">Política de privacidad</a></p>
+    </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
