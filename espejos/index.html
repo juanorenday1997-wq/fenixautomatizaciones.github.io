@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espejos personalizados | Impresos y diseños Rivera</title>
+  <meta name="description" content="Espejos personalizados con impresión UV. Elige un diseño del catálogo o sube el tuyo, pruébalo con tu cámara y recíbelo en todo México.">
+  <meta name="theme-color" content="#141414">
+  <meta property="og:title" content="Espejos personalizados | Impresos y diseños Rivera">
+  <meta property="og:description" content="Diseños retro, frases y cartas coleccionables impresos sobre espejo. Pruébalos con tu cámara.">
+  <meta property="og:image" content="img/carta-entrenador.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='4' width='48' height='56' rx='8' fill='%23e63946'/%3E%3Crect x='14' y='10' width='36' height='44' rx='4' fill='%23dfe7ef'/%3E%3Cpath d='M20 44 40 16' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-bar" role="note">Tienda demo · No se realizan cargos reales · Tarjeta de prueba <strong>4242 4242 4242 4242</strong></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Impresos y diseños Rivera, inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text"><strong>Impresos y diseños</strong> Rivera</span>
+      </a>
+      <nav class="main-nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#personaliza">Personaliza</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2M10 21h.01M18 21h.01"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ TIENDA ============ -->
+  <main id="shopView">
+    <section class="hero" id="inicio">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">Hecho a mano en nuestro taller</span>
+          <h1>Espejos que dicen algo de ti.</h1>
+          <p class="lead">Diseños retro, frases y cartas coleccionables impresos en UV directamente sobre espejo. Elige uno del catálogo o sube tu propio diseño, y pruébalo con tu cámara antes de comprar.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn-ghost" href="#personaliza">Diseñar el mío</a>
+          </div>
+          <ul class="hero-points">
+            <li><b>3–5 días</b> de producción</li>
+            <li><b>Envío</b> a todo México</li>
+            <li><b>Gratis</b> desde $2,500</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="img/carta-entrenador.jpg" alt="" class="hero-img a" width="1024" height="1536">
+          <img src="img/escritorio-retro.jpg" alt="" class="hero-img b" width="660" height="920">
+          <img src="img/cool-people.jpg" alt="" class="hero-img c" width="300" height="540">
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="wrap trust-grid">
+        <div><span class="ti">◆</span><div><b>Acrílico espejo 3 mm</b><small>Ligero e inastillable</small></div></div>
+        <div><span class="ti">◆</span><div><b>Impresión UV</b><small>Colores que no se despintan</small></div></div>
+        <div><span class="ti">◆</span><div><b>Pruébalo con tu cámara</b><small>Mírate antes de pedir</small></div></div>
+        <div><span class="ti">◆</span><div><b>Pago seguro</b><small>Tarjeta, OXXO o SPEI</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Catálogo</span>
+            <h2>Diseños listos para tu pared</h2>
+          </div>
+          <div class="chips" role="tablist" aria-label="Filtrar catálogo" id="filters">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="chip" data-filter="retro" role="tab" aria-selected="false">Retro</button>
+            <button class="chip" data-filter="frases" role="tab" aria-selected="false">Frases</button>
+            <button class="chip" data-filter="cartas" role="tab" aria-selected="false">Cartas</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONALIZADOR ============ -->
+    <section class="section section-alt" id="personaliza">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Personaliza</span>
+            <h2>Sube tu diseño y velo en vivo</h2>
+            <p class="muted">Elige tamaño y forma, carga tu imagen y ajusta dónde queda el espejo. Un diseñador revisa tu archivo antes de imprimir.</p>
+          </div>
+        </div>
+
+        <div class="builder">
+          <div class="builder-preview">
+            <div class="preview-sticky">
+              <div class="stage-wrap" id="customStageWrap">
+                <div class="stage" id="customStage">
+                  <div class="mirror-layer" id="customMirror"><div class="mirror-sheen"></div><video playsinline muted></video></div>
+                  <canvas class="frame-layer" id="customCanvas"></canvas>
+                  <div class="stage-empty" id="stageEmpty">
+                    <svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4 16l4.5-4.5a2 2 0 0 1 2.8 0L16 16m-2-2 1.5-1.5a2 2 0 0 1 2.8 0L20 14M14 8h.01M6 20h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/></svg>
+                    <span>Tu diseño aparecerá aquí</span>
+                  </div>
+                </div>
+              </div>
+              <div class="preview-meta">
+                <span id="previewDims">40 × 60 cm</span>
+                <span class="dpi" id="dpiBadge" hidden></span>
+              </div>
+              <div class="cam-controls" data-cam-for="custom">
+                <button class="btn btn-dark btn-sm" type="button" data-cam="start">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M15 10l4.6-2.3A1 1 0 0 1 21 8.6v6.8a1 1 0 0 1-1.4.9L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z"/></svg>
+                  Verme en el espejo
+                </button>
+                <button class="btn btn-ghost btn-sm" type="button" data-cam="snap" hidden>Tomar foto</button>
+                <button class="btn btn-ghost btn-sm" type="button" data-cam="stop" hidden>Apagar cámara</button>
+              </div>
+              <p class="cam-msg" data-cam-msg="custom" role="status"></p>
+            </div>
+          </div>
+
+          <form class="builder-form" id="customForm" novalidate>
+            <fieldset class="step">
+              <legend><span class="num">1</span> Tamaño</legend>
+              <div class="pill-group" id="customSizes"></div>
+              <div class="custom-dims" id="customDims" hidden>
+                <label>Ancho (cm)<input type="number" id="cw" min="20" max="120" value="45" inputmode="numeric"></label>
+                <span class="x">×</span>
+                <label>Alto (cm)<input type="number" id="ch" min="20" max="150" value="70" inputmode="numeric"></label>
+              </div>
+              <p class="hint">Medida libre: de 20 a 120 cm de ancho y hasta 150 cm de alto.</p>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><span class="num">2</span> Forma y material</legend>
+              <div class="seg" role="radiogroup" aria-label="Forma">
+                <label><input type="radio" name="shape" value="rect" checked><span>Rectangular</span></label>
+                <label><input type="radio" name="shape" value="round"><span>Esquinas redondas</span></label>
+                <label><input type="radio" name="shape" value="arch"><span>Arco</span></label>
+              </div>
+              <div class="seg" role="radiogroup" aria-label="Material">
+                <label><input type="radio" name="cmat" value="acrilico" checked><span>Acrílico espejo 3 mm</span></label>
+                <label><input type="radio" name="cmat" value="vidrio"><span>Vidrio espejo 4 mm (+35%)</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><span class="num">3</span> Tu diseño</legend>
+              <label class="dropzone" id="dropzone">
+                <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp">
+                <span class="dz-icon" aria-hidden="true">↑</span>
+                <span class="dz-text"><b>Arrastra tu imagen</b> o toca para elegirla</span>
+                <span class="dz-sub">PNG, JPG o WEBP · hasta 25 MB · ideal 150 dpi o más</span>
+              </label>
+              <div class="file-info" id="fileInfo" hidden>
+                <img id="fileThumb" alt="Miniatura de tu diseño">
+                <div><b id="fileName"></b><small id="fileMeta"></small></div>
+                <button type="button" class="link-btn" id="fileRemove">Quitar</button>
+              </div>
+              <p class="field-error" id="fileError" role="alert"></p>
+
+              <div class="seg" role="radiogroup" aria-label="Tipo de diseño">
+                <label><input type="radio" name="mode" value="frame" checked><span>Marco con ventana de espejo</span></label>
+                <label><input type="radio" name="mode" value="overlay"><span>Diseño sobre el espejo (PNG transparente)</span></label>
+              </div>
+              <p class="hint" id="modeHint">Tu imagen se imprime alrededor y el centro queda como espejo.</p>
+
+              <div class="sliders" id="adjustBox">
+                <label>Zoom <output id="zoomOut">100%</output><input type="range" id="zoom" min="100" max="250" value="100"></label>
+                <label>Mover horizontal<input type="range" id="panX" min="-100" max="100" value="0"></label>
+                <label>Mover vertical<input type="range" id="panY" min="-100" max="100" value="0"></label>
+              </div>
+              <div class="sliders" id="windowBox">
+                <label>Margen superior <output id="mtOut">18%</output><input type="range" id="mt" min="4" max="45" value="18"></label>
+                <label>Margen lateral <output id="msOut">12%</output><input type="range" id="ms" min="4" max="40" value="12"></label>
+                <label>Margen inferior <output id="mbOut">14%</output><input type="range" id="mb" min="4" max="45" value="14"></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="step">
+              <legend><span class="num">4</span> Detalles</legend>
+              <label class="field">Notas para el diseñador <span class="opt">(opcional)</span>
+                <textarea id="customNotes" rows="3" maxlength="400" placeholder="Ej. cambiar el nombre por “Sofía”, quitar el fondo, etc."></textarea>
+              </label>
+              <label class="check"><input type="checkbox" id="rightsCheck"> Confirmo que tengo derecho a usar esta imagen.</label>
+              <p class="field-error" id="rightsError" role="alert"></p>
+            </fieldset>
+
+            <div class="price-box">
+              <div>
+                <small>Precio estimado</small>
+                <strong id="customPrice">$0</strong>
+                <small class="muted" id="customPriceNote">Incluye revisión de diseño · IVA incluido</small>
+              </div>
+              <div class="qty" aria-label="Cantidad">
+                <button type="button" data-q="-1" aria-label="Menos">−</button>
+                <input type="number" id="customQty" value="1" min="1" max="20" aria-label="Cantidad">
+                <button type="button" data-q="1" aria-label="Más">+</button>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit">Agregar al carrito</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="wrap">
+        <span class="eyebrow">Cómo funciona</span>
+        <h2>De tu idea a tu pared en 4 pasos</h2>
+        <ol class="how">
+          <li><b>Elige o sube</b><span>Un diseño del catálogo o tu propia imagen.</span></li>
+          <li><b>Pruébalo</b><span>Usa tu cámara para verte en el espejo.</span></li>
+          <li><b>Revisamos</b><span>Te enviamos la prueba final por WhatsApp antes de imprimir.</span></li>
+          <li><b>Recíbelo</b><span>Empacado con esquineros y protección, listo para colgar.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="wrap faq-wrap">
+        <div>
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Lo que más nos preguntan</h2>
+          <p class="muted">¿Otra duda? Escríbenos y te respondemos el mismo día hábil.</p>
+        </div>
+        <div class="faq">
+          <details><summary>¿De qué material es el espejo?</summary><p>Por defecto usamos acrílico espejo de 3 mm: es ligero, no se astilla y es ideal para recámaras de niños o negocios. También ofrecemos vidrio espejo de 4 mm con canto pulido.</p></details>
+          <details><summary>¿Cómo se cuelga?</summary><p>Incluimos cinta doble cara de alta resistencia y dos colgadores adhesivos. Para medidas mayores a 60 × 90 cm enviamos taquetes y pijas.</p></details>
+          <details><summary>¿Cuánto tarda mi pedido?</summary><p>Producción de 3 a 5 días hábiles, más el tiempo de envío elegido. Los personalizados empiezan a producirse cuando apruebas la prueba de diseño.</p></details>
+          <details><summary>¿Qué resolución necesita mi imagen?</summary><p>Recomendamos al menos 150 dpi al tamaño final (por ejemplo 2,400 × 3,600 px para 40 × 60 cm). El personalizador te avisa si tu imagen se verá pixelada.</p></details>
+          <details><summary>¿Puedo devolverlo?</summary><p>Los diseños de catálogo tienen 15 días de devolución. Los personalizados no tienen devolución, pero si llega dañado lo reponemos sin costo.</p></details>
+          <details><summary>¿Emiten factura?</summary><p>Sí. Marca “Requiero factura” al pagar y te enviamos el CFDI 4.0 a tu correo en un máximo de 72 horas.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CHECKOUT ============ -->
+  <main id="checkoutView" class="checkout" hidden>
+    <div class="wrap">
+      <button class="link-btn back" type="button" id="backToShop">← Seguir comprando</button>
+      <ol class="stepper" id="stepper">
+        <li class="is-current"><span>1</span>Envío</li>
+        <li><span>2</span>Entrega</li>
+        <li><span>3</span>Pago</li>
+        <li><span>4</span>Listo</li>
+      </ol>
+
+      <div class="checkout-grid" id="checkoutGrid">
+        <form class="checkout-form" id="checkoutForm" novalidate>
+          <!-- Paso 1 -->
+          <section class="co-step" data-step="1">
+            <h2>Datos de contacto</h2>
+            <div class="grid-2">
+              <label class="field">Nombre<input name="nombre" autocomplete="given-name" required></label>
+              <label class="field">Apellidos<input name="apellidos" autocomplete="family-name" required></label>
+              <label class="field">Correo electrónico<input name="email" type="email" autocomplete="email" required></label>
+              <label class="field">WhatsApp / teléfono<input name="tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 dígitos" required pattern="\d{10}"></label>
+            </div>
+            <h2>Dirección de envío</h2>
+            <div class="grid-2">
+              <label class="field">Código postal<input name="cp" inputmode="numeric" autocomplete="postal-code" maxlength="5" required pattern="\d{5}"></label>
+              <label class="field">Estado<select name="estado" autocomplete="address-level1" required id="estadoSel"><option value="">Selecciona…</option></select></label>
+              <label class="field">Municipio / alcaldía<input name="municipio" autocomplete="address-level2" required></label>
+              <label class="field">Colonia<input name="colonia" autocomplete="address-level3" required></label>
+              <label class="field span-2">Calle<input name="calle" autocomplete="address-line1" required></label>
+              <label class="field">Número exterior<input name="ext" required></label>
+              <label class="field">Número interior <span class="opt">(opcional)</span><input name="int"></label>
+              <label class="field span-2">Referencias <span class="opt">(opcional)</span><input name="refs" placeholder="Entre calles, color de fachada…"></label>
+            </div>
+            <label class="check"><input type="checkbox" name="factura" id="facturaCheck"> Requiero factura (CFDI 4.0)</label>
+            <div class="grid-2" id="facturaBox" hidden>
+              <label class="field">RFC<input name="rfc" maxlength="13" style="text-transform:uppercase" pattern="[A-Za-zÑñ&]{3,4}\d{6}[A-Za-z0-9]{3}"></label>
+              <label class="field">Razón social<input name="razon"></label>
+              <label class="field">Régimen fiscal<select name="regimen"><option value="">Selecciona…</option><option>601 General de Ley Personas Morales</option><option>605 Sueldos y Salarios</option><option>612 Personas Físicas con Actividades Empresariales</option><option>626 Régimen Simplificado de Confianza</option></select></label>
+              <label class="field">Uso de CFDI<select name="usocfdi"><option>G03 Gastos en general</option><option>G01 Adquisición de mercancías</option><option>S01 Sin efectos fiscales</option></select></label>
+              <label class="field">CP fiscal<input name="cpfiscal" inputmode="numeric" maxlength="5" pattern="\d{5}"></label>
+            </div>
+            <div class="co-actions"><button class="btn btn-primary" type="button" data-next="2">Continuar a entrega</button></div>
+          </section>
+
+          <!-- Paso 2 -->
+          <section class="co-step" data-step="2" hidden>
+            <h2>Método de entrega</h2>
+            <div class="radio-cards" id="shipOptions"></div>
+            <p class="hint">Los tiempos se suman a 3–5 días hábiles de producción.</p>
+            <div class="co-actions">
+              <button class="btn btn-ghost" type="button" data-prev="1">Atrás</button>
+              <button class="btn btn-primary" type="button" data-next="3">Continuar a pago</button>
+            </div>
+          </section>
+
+          <!-- Paso 3 -->
+          <section class="co-step" data-step="3" hidden>
+            <h2>Pago</h2>
+            <div class="pay-tabs" role="radiogroup" aria-label="Método de pago">
+              <label><input type="radio" name="pay" value="card" checked><span>Tarjeta</span></label>
+              <label><input type="radio" name="pay" value="oxxo"><span>OXXO</span></label>
+              <label><input type="radio" name="pay" value="spei"><span>Transferencia SPEI</span></label>
+            </div>
+
+            <div class="pay-panel" data-pay="card">
+              <div class="card-visual" id="cardVisual">
+                <span class="cv-brand" id="cvBrand">TARJETA</span>
+                <span class="cv-num" id="cvNum">•••• •••• •••• ••••</span>
+                <span class="cv-row"><span id="cvName">NOMBRE DEL TITULAR</span><span id="cvExp">MM/AA</span></span>
+              </div>
+              <div class="grid-2">
+                <label class="field span-2">Número de tarjeta<input name="cc" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234" maxlength="23"></label>
+                <label class="field span-2">Nombre como aparece en la tarjeta<input name="ccname" autocomplete="cc-name"></label>
+                <label class="field">Vencimiento<input name="ccexp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5"></label>
+                <label class="field">CVV<input name="cvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"></label>
+                <label class="field span-2">Meses sin intereses
+                  <select name="msi" id="msiSel"><option value="1">Pago de contado</option></select>
+                </label>
+              </div>
+              <p class="hint">Prueba con 4242 4242 4242 4242 (aprobada) o 4000 0000 0000 0002 (rechazada). Cualquier fecha futura y CVV.</p>
+            </div>
+            <div class="pay-panel" data-pay="oxxo" hidden>
+              <p>Al confirmar te daremos una referencia para pagar en efectivo en cualquier OXXO. Tienes 48 horas para pagar; tu pedido entra a producción al acreditarse.</p>
+            </div>
+            <div class="pay-panel" data-pay="spei" hidden>
+              <p>Al confirmar te mostraremos una CLABE única para transferir desde tu banca en línea. Se acredita en minutos.</p>
+            </div>
+
+            <label class="check"><input type="checkbox" name="terms" id="termsCheck"> Acepto los términos de venta y el <a href="../privacy.html" target="_blank" rel="noopener">aviso de privacidad</a>.</label>
+            <p class="field-error" id="payError" role="alert"></p>
+            <div class="co-actions">
+              <button class="btn btn-ghost" type="button" data-prev="2">Atrás</button>
+              <button class="btn btn-primary" type="submit" id="payBtn">Pagar</button>
+            </div>
+          </section>
+        </form>
+
+        <aside class="summary" id="summary" aria-label="Resumen del pedido">
+          <h3>Tu pedido</h3>
+          <ul class="sum-items" id="sumItems"></ul>
+          <form class="coupon" id="couponForm">
+            <input id="couponInput" placeholder="Código de descuento" aria-label="Código de descuento">
+            <button class="btn btn-ghost btn-sm" type="submit">Aplicar</button>
+          </form>
+          <p class="coupon-msg" id="couponMsg" role="status"></p>
+          <dl class="totals" id="sumTotals"></dl>
+        </aside>
+      </div>
+
+      <!-- Paso 4 -->
+      <section class="confirm" id="confirmView" hidden>
+        <div class="confirm-head">
+          <div class="ok-badge" aria-hidden="true">✓</div>
+          <div>
+            <h2 id="confirmTitle">¡Pedido confirmado!</h2>
+            <p class="muted" id="confirmSub"></p>
+          </div>
+        </div>
+        <div class="confirm-grid">
+          <div class="confirm-detail" id="confirmDetail"></div>
+          <div class="wa-col">
+            <div class="wa-switch" role="tablist" aria-label="Vista de WhatsApp">
+              <button class="chip is-active" data-wa="cliente" role="tab" aria-selected="true">Lo que recibe el cliente</button>
+              <button class="chip" data-wa="taller" role="tab" aria-selected="false">Lo que recibe el taller</button>
+            </div>
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="wa-top">
+                <span class="wa-back">‹</span>
+                <span class="wa-avatar" id="waAvatar">R</span>
+                <div class="wa-who"><b id="waName">Impresos y diseños Rivera</b><small id="waStatus">cuenta de empresa</small></div>
+              </div>
+              <div class="wa-chat" id="waChat"></div>
+              <div class="wa-input"><span>Mensaje</span><i></i></div>
+            </div>
+            <a class="btn btn-wa btn-block" id="waShare" target="_blank" rel="noopener">Compartir resumen por WhatsApp</a>
+          </div>
+        </div>
+        <div class="co-actions center"><button class="btn btn-primary" type="button" id="newOrder">Volver a la tienda</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><strong>Impresos y diseños</strong> Rivera</span></div>
+        <p class="muted">Espejos personalizados con impresión UV. Taller propio en México.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#personaliza">Personaliza</a>
+        <a href="#faq">Preguntas</a>
+        <a href="../privacy.html">Aviso de privacidad</a>
+      </div>
+      <p class="muted small">© 2026 Impresos y diseños Rivera · Sitio de demostración, los pagos son simulados.</p>
+    </div>
+  </footer>
+
+  <!-- ============ CARRITO ============ -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Carrito" aria-hidden="true" tabindex="-1">
+    <div class="drawer-head">
+      <h3>Tu carrito</h3>
+      <button class="icon-btn" type="button" id="cartClose" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="ship-progress" id="shipProgress"></div>
+      <div class="row"><span>Subtotal</span><b id="cartSubtotal">$0</b></div>
+      <button class="btn btn-primary btn-block" type="button" id="goCheckout">Ir a pagar</button>
+    </div>
+  </aside>
+
+  <!-- ============ PRODUCTO ============ -->
+  <dialog class="modal" id="productModal" aria-labelledby="pmName">
+    <button class="icon-btn modal-close" type="button" data-close aria-label="Cerrar">✕</button>
+    <div class="pm-grid">
+      <div class="pm-media">
+        <div class="stage-wrap">
+          <div class="stage" id="pmStage">
+            <img class="photo-layer" id="pmPhoto" alt="">
+            <div class="mirror-layer" id="pmMirror" hidden><div class="mirror-sheen"></div><video playsinline muted></video></div>
+            <img class="frame-layer" id="pmFrame" alt="" hidden>
+          </div>
+        </div>
+        <div class="cam-controls" data-cam-for="product">
+          <button class="btn btn-dark btn-sm" type="button" data-cam="start">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M15 10l4.6-2.3A1 1 0 0 1 21 8.6v6.8a1 1 0 0 1-1.4.9L15 14M5 18h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2z"/></svg>
+            Verme en el espejo
+          </button>
+          <button class="btn btn-ghost btn-sm" type="button" data-cam="snap" hidden>Tomar foto</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-cam="stop" hidden>Apagar cámara</button>
+        </div>
+        <p class="cam-msg" data-cam-msg="product" role="status"></p>
+      </div>
+      <form class="pm-info" id="pmForm" novalidate>
+        <span class="eyebrow" id="pmCat"></span>
+        <h2 id="pmName"></h2>
+        <p class="pm-price"><strong id="pmPrice"></strong> <small class="muted">IVA incluido</small></p>
+        <p id="pmDesc"></p>
+        <div class="field-label">Tamaño</div>
+        <div class="pill-group" id="pmSizes"></div>
+        <div class="field-label">Material</div>
+        <div class="seg" role="radiogroup" aria-label="Material">
+          <label><input type="radio" name="pmat" value="acrilico" checked><span>Acrílico 3 mm</span></label>
+          <label><input type="radio" name="pmat" value="vidrio"><span>Vidrio 4 mm (+35%)</span></label>
+        </div>
+        <label class="field" id="pmTextWrap" hidden><span id="pmTextLabel">Texto personalizado</span> <span class="opt">(gratis)</span><input id="pmText" maxlength="40"></label>
+        <div class="pm-buy">
+          <div class="qty" aria-label="Cantidad">
+            <button type="button" data-q="-1" aria-label="Menos">−</button>
+            <input type="number" id="pmQty" value="1" min="1" max="20" aria-label="Cantidad">
+            <button type="button" data-q="1" aria-label="Más">+</button>
+          </div>
+          <button class="btn btn-primary" type="submit">Agregar al carrito</button>
+        </div>
+        <ul class="pm-feats">
+          <li>Producción 3–5 días hábiles</li>
+          <li>Incluye kit para colgar</li>
+          <li>Devolución 15 días en diseños de catálogo</li>
+        </ul>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Foto tomada -->
+  <dialog class="modal modal-sm" id="snapModal" aria-label="Tu foto en el espejo">
+    <button class="icon-btn modal-close" type="button" data-close aria-label="Cerrar">✕</button>
+    <h3>Así te ves</h3>
+    <img id="snapImg" alt="Foto tuya dentro del espejo" class="snap-img">
+    <div class="co-actions"><a class="btn btn-primary" id="snapDownload" download="mi-espejo.jpg">Descargar foto</a></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
